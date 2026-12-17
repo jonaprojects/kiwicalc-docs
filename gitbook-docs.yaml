@@ -1,0 +1,11 @@
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+site:
+  title: kiwicalc
+  structure:
+    - type: space
+      key: space-1
+      title: kiwicalc
+      path: kiwicalc
+      default: true
+      content:
+        directory: ./kiwicalc
